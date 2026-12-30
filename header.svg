@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1b2d"/>
+      <stop offset="1" stop-color="#2b4a6f"/>
+    </linearGradient>
+    <g id="cloud" fill="#ffffff">
+      <circle cx="40" cy="40" r="25"/>
+      <circle cx="75" cy="28" r="35"/>
+      <circle cx="115" cy="42" r="23"/>
+      <rect x="15" y="40" width="123" height="25" rx="12"/>
+    </g>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="url(#sky)"/>
+
+  <g opacity="0.15">
+    <animateTransform attributeName="transform" type="translate" from="-200 20" to="1250 20" dur="40s" begin="-10s" repeatCount="indefinite"/>
+    <use href="#cloud"/>
+  </g>
+  <g opacity="0.10">
+    <animateTransform attributeName="transform" type="translate" from="-300 150" to="1250 150" dur="60s" begin="-35s" repeatCount="indefinite"/>
+    <use href="#cloud" transform="scale(1.6)"/>
+  </g>
+  <g opacity="0.20">
+    <animateTransform attributeName="transform" type="translate" from="-150 180" to="1250 180" dur="30s" begin="-22s" repeatCount="indefinite"/>
+    <use href="#cloud" transform="scale(0.8)"/>
+  </g>
+
+  <g text-anchor="middle" font-family="Consolas, Menlo, monospace">
+    <text x="600" y="125" font-size="64" font-weight="bold" fill="#ffffff">Daniel Gullin</text>
+    <text x="600" y="175" font-size="24" fill="#ff9900">$ ssh daniel@the-cloud<tspan>_<animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
+  </g>
+</svg>
