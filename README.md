@@ -37,7 +37,12 @@ and today I **build, maintain and migrate** things in the cloud.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-**Battle focus:** high availability · security · automation · FinOps · migrations
+### `$ crontab -l`
+    * * * * *   keep it highly available
+    * * * * *   lock it down
+    * * * * *   automate the boring stuff
+    0 8 * * 1   hunt wasted cloud spend
+    @reboot     migrate something
 
 ### `$ cat /etc/motd`
 1. Automate anything you do twice
