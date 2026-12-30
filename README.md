@@ -14,7 +14,7 @@
 
 Cloud architect with a strong DevOps mindset and almost 30 years in the trenches.
 I started on HP-UX, Solaris and firewalls in the 90s, have been a CTO along the way,
-and today I **build, maintain and migrate** things in the cloud.
+and today I **build, maintain and migrate** things in the cloud, in the datacenter, or wherever I happen to be.
 
 ### `$ uptime`
 
