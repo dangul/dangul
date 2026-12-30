@@ -60,6 +60,6 @@ AWS Solutions Architect (2017) · AWS SysOps Administrator (2019) · RHCSA (2010
 
 *`while true; do build; maintain; migrate; done`*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:232F3E,100:FF9900&height=100&section=footer" width="100%" alt="" />
+<img src="./footer.svg" width="100%" alt="" />
 
 </div>
