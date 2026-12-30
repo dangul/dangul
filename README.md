@@ -29,14 +29,23 @@ and today I **build, maintain and migrate** things in the cloud.
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Security](https://img.shields.io/badge/Security-C0392B?style=for-the-badge&logo=letsencrypt&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 ![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=for-the-badge)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
 **Battle focus:** high availability · security · automation · FinOps · migrations
+
+### `$ cat /etc/motd`
+1. Automate anything you do twice
+2. Logs don't lie
+3. Never deploy on a Friday (unless you have to)
+
+### `$ finger daniel`
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/dangul/)
 
 ### `$ ls ~/projects`
 
@@ -54,6 +63,8 @@ and today I **build, maintain and migrate** things in the cloud.
 ### `$ history | grep cert`
 
 AWS Solutions Architect (2017) · AWS SysOps Administrator (2019) · RHCSA (2010) · RHCE (2011)
+
+
 
 ---
 
