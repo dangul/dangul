@@ -46,6 +46,10 @@ and today I **build, maintain and migrate** things in the cloud.
 | [aws-tf-backuproute53](https://github.com/dangul/aws-tf-backuproute53) | Route 53 backup, the Terraform way |
 | [aws-tf-bootstrap](https://github.com/dangul/aws-tf-bootstrap) | Terraform bootstrap for AWS |
 | [market_monitor](https://github.com/dangul/market_monitor) | Multi-index volatility monitor with Pushover alerts |
+| [nuclear_status](https://github.com/dangul/nuclear_status) | Status monitoring for nuclear power |
+| [log-agent](https://github.com/dangul/log-agent) | Agent for log handling |
+| [aws-password-expiry-notify](https://github.com/dangul/aws-password-expiry-notify) | Notifies AWS users before their password expires |
+| [aws-checksupportplan](https://github.com/dangul/aws-checksupportplan) | Checks which AWS Support plan an account is on |
 
 ### `$ history | grep cert`
 
