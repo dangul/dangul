@@ -28,6 +28,6 @@
 
   <g text-anchor="middle" font-family="Consolas, Menlo, monospace">
     <text x="600" y="125" font-size="64" font-weight="bold" fill="#ffffff">Daniel Gullin</text>
-    <text x="600" y="175" font-size="24" fill="#ff9900">$ ssh daniel@the-cloud<tspan>_<animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
+    <text x="600" y="175" font-size="24" fill="#ff9900">$ ./configure && make && make coffee<tspan>_<animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
   </g>
 </svg>
