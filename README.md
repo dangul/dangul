@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:232F3E,100:FF9900&height=200&section=header&text=Daniel%20Gullin&fontSize=60&fontColor=ffffff&fontAlignY=38" width="100%" alt="Daniel Gullin" />
+<img src="./header.svg" width="100%" alt="Daniel Gullin" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF9900&center=true&vCenter=true&width=600&lines=Born+in+old-school+Linux+%F0%9F%90%A7;Shaped+as+a+console+cowboy+%F0%9F%A4%A0;Evolved+into+an+AWS+street+samurai+%E2%98%81%EF%B8%8F;Still+running+where+others+crash+%E2%9A%A1" alt="Born in old-school Linux. Still running where others crash." />
 
