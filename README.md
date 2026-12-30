@@ -21,8 +21,8 @@ and today I **build, maintain and migrate** things in the cloud, in the datacent
 ```text
 🐧 1997   Born in old-school Linux & Unix
 🤠 2000s  Shaped as a console cowboy
-☁️ 2010s  Evolved into an AWS street samurai
-⚡ now    Still running where others crash
+☁️ 2020s  Evolved into an AWS street samurai
+⚡ now    Cloud architect by day, firefighter when prod burns
 ```
 
 ### `$ cat /etc/arsenal`
