@@ -42,7 +42,10 @@ and today I **build, maintain and migrate** things in the cloud.
 ### `$ cat /etc/motd`
 1. Automate anything you do twice
 2. Logs don't lie
-3. Never deploy on a Friday (unless you have to)
+3. Never deploy on a Friday 😬🔥🙅‍♂️
+4. It's always DNS. Even when it's not DNS, it's DNS
+5. `chmod 777` is not a solution, it's a cry for help
+6. I'd tell you a UDP joke, but you might not get it
 
 ### `$ finger daniel`
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/dangul/)
